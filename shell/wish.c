@@ -96,7 +96,6 @@ int main(int argc, char *argv[]) {
         if (strcmp(token, "&") == 0) { // parallel command
             if (argumentCounter == 0) {
                 r[cmdCounter] = -1;
-                errorMessage();
                 break;
             }
             if (cmdCounter >= 63) {
