@@ -139,21 +139,14 @@ int main(int argc, char *argv[]) {
         continue;
     }
     // check if input or cmd empty
-    if (argumentCounter == 0) {
-        if (cmdCounter > 0) {
-            errorMessage();
-            continue;
-        }
-    }
-    if (cmdCounter == 0 && argumentCounter == 0) {
-        if (r[cmdCounter] == 1) {
+    if (argumentCounter > 0) {
+        cmd[cmdCounter][argumentCounter] = NULL;
+        cmdCounter = cmdCounter + 1;
+    } else if (cmdCounter == 0){
+        if (r[0] == 1) {
             errorMessage();
         }
         continue;
-    }
-    if (argumentCounter > 0) {
-        cmd[cmdCounter][argumentCounter] = NULL;
-        cmdCounter++;
     }
     // check after redirection errors
     int err = 0;
