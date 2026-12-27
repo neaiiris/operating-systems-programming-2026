@@ -1,0 +1,9 @@
+pwd
+ls
+mkdir shellTest
+cd shellTest
+touch testi.txt
+cd ..
+ls -la /tmp > output
+cat output
+ls -la /tmp & pwd & ls -l /bin
