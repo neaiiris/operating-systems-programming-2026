@@ -5,13 +5,13 @@
 int main(int argc, char *argv[]) {
     // initialize variables
     char *line = NULL;
-    char *st = argv[1]; // storing the searchterm
     size_t len = 0;
 
     if (argc < 2) { // check if there is search term
         printf("my-grep: searchterm [file ...]\n");
         return 1; // if not search term exit and return 1
     }
+    char *st = argv[1]; // storing the searchterm
     // if there is no file, then read input
     if (argc == 2) {
         while (getline(&line, &len, stdin) != -1) {
