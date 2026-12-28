@@ -22,14 +22,10 @@ gcc -o my-unzip my-unzip.c -Wall -Werror
   Jos ei anneta argumenttia, tulostuu virheilmoitus my-grep: searchterm [file ...]. 
 
 #### my-zip
-- my-zip.c on ohjelma, joka pakkaa tiedostot zip.z tiedostomuotoon.
-  Ohjelmalla pystytään pakkaamaan 1 tai useampi tiedosto. Jos ei anneta tiedostoa, tulostuu virheilmoitus my-zip: file1 [file2 ...].
-  Tiedostot pakataan binäärimuotoon.
+- my-zip.c on ohjelma, joka pakkaa tiedostot käyttäen RLE-menetelmää. Ohjelmalla pystytään pakkaamaan 1 tai useampi tiedosto. Ohjelma lukee merkit yksi kerrallaan ja pakkaa ne. Jos ei anneta tiedostoa, tulostuu virheilmoitus my-zip: file1 [file2 ...]. Tiedostojen pakattu tuloste on binäärimuodossa ja tulostetaan stdout.
   
 #### my-unzip
-- my-unzip.c on ohjelma, joka purkaa tiedostot, jotka on pakattu zip.z muotoon. 
-Ohjelmalla voidaan purkaa joko yksi tai useita tiedostoja kerralla. 
-Jos tiedostoa ei anneta, tulostetaan virheilmoitus my-unzip: file1 [file2 ...] ja palauttaa 1.
+- my-unzip.c on ohjelma, joka purkaa tiedostot, jotka on pakattu RLE-menetelmällä my-zip ohjelmassa. Ohjelmalla voidaan purkaa joko yksi tai useita tiedostoja kerralla. Tulostetaan stdout. Jos tiedostoa ei anneta, tulostetaan virheilmoitus my-unzip: file1 [file2 ...] ja palauttaa 1. Tiedoston purkamisen jälkeen siitä tulee pakkaamaton yhtenäinen tekstirivi. 
 
 ## Ohjelmien käyttö (esimerkki tiedostonimet)
 ```bash
